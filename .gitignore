@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Demo 输出（含检测结果，可能涉及隐私，不入库）
+demo/*.json
+demo/result*.json
+demo/*.mp4
+demo/*.avi
+demo/output/
+
+# 操作系统 / 编辑器
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# 临时文件
+*.tmp
+~$*.pptx
