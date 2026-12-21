@@ -150,7 +150,7 @@ classroom-study-space-occupancy/
 ├── .gitignore                   # Git 忽略规则
 ├── docs/                        # 文档
 │   ├── 立项展示讲稿.md           # 5 分钟逐字讲稿
-│   └── 答辩话术.md               # 老师追问时的盾牌话术
+│   └── 教室自习空间-立项展示讲稿.docx   # 讲稿 Word 版
 ├── slides/                      # 展示材料
 │   └── 教室自习空间立项展示_定稿版.pptx   # 8 页最终版 PPT
 └── demo/                        # 边缘占用感知原型
